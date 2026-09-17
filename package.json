@@ -1,0 +1,9 @@
+{
+  "name": "mock-fx-rates-subagent",
+  "version": "1.0.0",
+  "description": "Demo-only A2A (Agent-to-Agent) sub-agent exposing a deterministic FX-rate conversion skill, used to exercise TrueFoundry Agent Gateway's Proxy-via-Gateway registration mode. No real market data.",
+  "type": "module",
+  "bin": { "mock-fx-rates-subagent": "./src/index.js" },
+  "scripts": { "start": "node src/index.js" },
+  "files": ["src"]
+}
