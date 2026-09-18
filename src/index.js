@@ -85,7 +85,11 @@ const server = createServer((req, res) => {
   const url = new URL(req.url, PUBLIC_URL);
   const stamp = new Date().toISOString();
   const authPresent = SECRET_HEADER in req.headers;
-  console.log(`${stamp} ${req.method} ${url.pathname} auth-header=${authPresent} ua=${req.headers["user-agent"] ?? "-"}`);
+  const shown = Object.keys(req.headers)
+    .filter((h) => /^x-|^authorization$|^accept$/.test(h))
+    .map((h) => `${h}=${h === "authorization" ? String(req.headers[h]).slice(0, 14) + "…" : req.headers[h]}`)
+    .join(",");
+  console.log(`${stamp} ${req.method} ${url.pathname} auth-header=${authPresent} ua=${req.headers["user-agent"] ?? "-"} hdrs=[${shown}]`);
 
   if (req.method === "GET" && (url.pathname === "/.well-known/agent-card.json" || url.pathname === "/.well-known/agent.json")) {
     return send(res, 200, agentCard);
