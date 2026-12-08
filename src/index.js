@@ -87,7 +87,7 @@ const server = createServer((req, res) => {
   const authPresent = SECRET_HEADER in req.headers;
   const shown = Object.keys(req.headers)
     .filter((h) => /^x-|^authorization$|^accept$/.test(h))
-    .map((h) => `${h}=${h === "authorization" ? String(req.headers[h]).slice(0, 14) + "…" : req.headers[h]}`)
+    .map((h) => `${h}=${h === SECRET_HEADER ? "[redacted]" : h === "authorization" ? String(req.headers[h]).slice(0, 14) + "…" : req.headers[h]}`)
     .join(",");
   console.log(`${stamp} ${req.method} ${url.pathname} auth-header=${authPresent} ua=${req.headers["user-agent"] ?? "-"} hdrs=[${shown}]`);
 

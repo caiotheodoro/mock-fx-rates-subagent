@@ -78,6 +78,6 @@ curl -s -X POST localhost:4747/ -H 'content-type: application/json' -H 'x-fx-sha
 - The rates are made up. Do not read any reply as a market quote.
 - Tasks live in memory and are never evicted. A restart clears them.
 - Without `FX_SHARED_SECRET`, any POST is accepted. The GET routes never check the secret.
-- Each request is logged to stdout with its `x-*` headers, so the shared secret is printed in plain text.
+- Each request is logged to stdout with its `x-*` headers. The shared-secret header is logged as `[redacted]`; any other `x-*` header is printed in plain text.
 - The amount is not validated. `1.2.3` comes back as `NaN`, in a task marked `completed`.
 - Gateway registration and its policies are configured in TrueFoundry and are not in this repo.
