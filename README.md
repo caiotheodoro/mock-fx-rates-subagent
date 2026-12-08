@@ -13,7 +13,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
-    <img src="docs/assets/hero-light.svg" alt="Three shapes in a row, joined by pairs of thin arrows for calls and replies. A thin outlined circle is the agent. A pale filled disc is the gateway, which adds the shared-secret header. A larger dashed capsule is this mock sub-agent, holding the method names message/send and tasks/get beside a pale slash with a square on each side." width="880">
+    <img src="docs/assets/hero-light.svg" alt="Three shapes in a row, joined by pairs of thin arrows for calls and replies. A thin outlined circle is the agent. A pale filled disc is the gateway, which adds the shared-secret header. A larger dashed capsule is this mock sub-agent, labelled fixed rate table. It holds the method names message/send and tasks/get and one sample rate from the table, 1 USD = 0.92 EUR." width="880">
   </picture>
 </p>
 
