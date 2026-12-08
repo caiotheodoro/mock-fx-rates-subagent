@@ -13,7 +13,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
-    <img src="docs/assets/hero-light.svg" alt="An agent calls the gateway. The gateway, the one solid disc, adds the shared-secret header and calls this mock sub-agent. The mock, drawn with a dashed outline, answers message/send and tasks/get from a fixed rate table." width="880">
+    <img src="docs/assets/hero-light.svg" alt="Three shapes in a row, joined by pairs of thin arrows for calls and replies. A thin outlined circle is the agent. A pale filled disc is the gateway, which adds the shared-secret header. A larger dashed capsule is this mock sub-agent, holding the method names message/send and tasks/get beside a pale slash with a square on each side." width="880">
   </picture>
 </p>
 
